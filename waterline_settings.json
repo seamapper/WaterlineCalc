@@ -1,0 +1,13 @@
+{
+  "draft_ref": "Keel",
+  "mapping_origin": "Granite Block / Physical Marker",
+  "origin_height": 2.63,
+  "origin_distance_stern": 36.96,
+  "origin_units": "m",
+  "bow_draft": 4.39,
+  "bow_distance_stern": 61.3,
+  "bow_units": "m",
+  "stern_draft": 5.0,
+  "stern_distance_stern": 0.0,
+  "stern_units": "m"
+}
