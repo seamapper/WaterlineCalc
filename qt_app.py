@@ -270,14 +270,16 @@ class MainWindow(QMainWindow):
             self.result_message.setStyleSheet("color: #c0392b;")
             self.statusBar().showMessage(result.error)
         elif result.waterline_sis is not None:
-            text = f"{result.waterline_sis:.4f} m"
+            text = f"{result.waterline_sis:.2f} m"
             self.waterline_value.setText(text)
             self.waterline_value.setStyleSheet("color: #1a5276;")
             self.result_message.setText(
-                f"Enter {result.waterline_sis:.4f} m in Kongsberg SIS as the Waterline parameter."
+                f"Enter {result.waterline_sis:.2f} m in Kongsberg SIS as the Waterline parameter."
             )
             self.result_message.setStyleSheet("color: #196f3d;")
-            self.statusBar().showMessage(f"Waterline for SIS: {result.waterline_sis:.4f} m")
+            self.statusBar().showMessage(
+                f"Waterline for SIS: {result.waterline_sis:.2f} m"
+            )
 
         rows = [
             ("Mapping origin X (m, +FWD from stern)", result.origin_x_m),
